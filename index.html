@@ -1,0 +1,1240 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Trần Duy Media – Sản xuất video marketing, iTVC, phim doanh nghiệp &amp; cho thuê studio</title>
+<meta name="description" content="Trần Duy Media – đối tác gia công video, hình ảnh toàn diện cho doanh nghiệp. Hơn 10 năm sản xuất video marketing, iTVC, phim doanh nghiệp, chụp ảnh quảng cáo và cho thuê studio.">
+<link rel="icon" href="images/brand/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap&subset=vietnamese" rel="stylesheet">
+<style>
+:root{
+  --navy-950:#070c16;--navy-900:#0b1220;--navy-800:#101a2d;--navy-700:#182838;
+  --paper:#f6f6f3;--paper-100:#eeeeea;--paper-200:#e2e2dc;--peach:#fdf3ea;
+  --ink:#0f1420;--ink-soft:#4b5362;--ink-muted:#8a909c;
+  --orange:#f86808;--orange-600:#e05a00;--white:#fff;
+  --sans:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --wrap:88rem;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);font-size:16px;line-height:1.6;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+ul,ol{list-style:none;margin:0;padding:0}
+h1,h2,h3,p{margin:0}
+svg{flex-shrink:0}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;left:16px;top:-60px;z-index:200;padding:8px 16px;border-radius:8px;background:var(--orange);color:#fff}
+.skip:focus{top:16px}
+
+/* ---------- shared ---------- */
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 20px}
+@media(min-width:640px){.wrap{padding:0 32px}}
+@media(min-width:1024px){.wrap{padding:0 40px}}
+.section{padding:4rem 0}
+@media(min-width:640px){.section{padding:5rem 0}}
+@media(min-width:1024px){.section{padding:6rem 0}}
+.eyebrow{margin-bottom:16px;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--orange)}
+.h-section{font-size:clamp(1.875rem,3.4vw,3rem);font-weight:700;line-height:1.18;letter-spacing:-.03em;text-wrap:balance}
+.accent{color:var(--orange)}
+.nowrap{white-space:nowrap}
+
+/* pill buttons */
+.btn{display:inline-flex;align-items:center;gap:12px;border-radius:999px;font-size:14px;font-weight:500;white-space:nowrap;transition:background-color .3s,color .3s,border-color .3s}
+.btn-arrow{padding:6px 6px 6px 22px}
+.btn .dot{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:var(--orange);color:#fff;transition:transform .3s var(--ease)}
+.btn:hover .dot{transform:translateX(2px)}
+.btn-white{background:#fff;color:var(--navy-900)}
+.btn-white:hover{background:var(--paper-100)}
+.btn-navy{background:var(--navy-900);color:#fff}
+.btn-navy:hover{background:var(--navy-700)}
+.btn-ghost{padding:12px 22px;border:1px solid rgba(255,255,255,.3);color:#fff}
+.btn-ghost:hover{background:#fff;color:var(--navy-900);border-color:#fff}
+.btn-line{padding:12px 22px;border:1px solid var(--paper-200);color:var(--ink)}
+.btn-line:hover{border-color:var(--ink)}
+.btn-orange{background:var(--orange);color:#fff}
+.btn-orange:hover{background:var(--orange-600)}
+.btn-orange .dot{background:#fff;color:var(--orange)}
+.ico{width:16px;height:16px}
+
+/* reveal on scroll */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0ms)}
+.reveal.is-in{opacity:1;transform:none}
+
+/* ---------- header ---------- */
+.header{position:fixed;top:12px;left:12px;right:12px;z-index:50}
+@media(min-width:640px){.header{top:20px;left:20px;right:20px}}
+.header-bar{display:flex;align-items:center;justify-content:space-between;max-width:86rem;height:64px;margin:0 auto;padding:0 8px 0 16px;border:1px solid rgba(255,255,255,.15);border-radius:999px;background:rgba(7,12,22,.45);color:#fff;box-shadow:0 10px 40px -20px rgba(0,0,0,.7);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:background-color .5s,border-color .5s,color .5s,box-shadow .5s}
+@media(min-width:1024px){.header-bar{display:grid;grid-template-columns:1fr auto 1fr;padding-left:8px}}
+.header.is-light .header-bar{border-color:rgba(255,255,255,.7);background:rgba(246,246,243,.85);color:var(--ink);box-shadow:0 12px 40px -24px rgba(11,18,32,.35)}
+.logo{position:relative;display:block;height:44px;aspect-ratio:989/768}
+@media(min-width:1024px){.logo{margin-left:16px}}
+.logo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .5s}
+.logo .logo-dark{opacity:0}
+.header.is-light .logo .logo-dark{opacity:1}
+.header.is-light .logo .logo-light{opacity:0}
+.nav{display:none;align-items:center;gap:4px}
+@media(min-width:1024px){.nav{display:flex}}
+.nav-link{display:inline-flex;align-items:center;gap:4px;padding:8px 16px;border-radius:999px;font-size:15px;font-weight:600;letter-spacing:.02em;white-space:nowrap;opacity:.82;transition:background-color .3s,opacity .3s}
+@media(min-width:1280px){.nav-link{padding:8px 20px}}
+.nav-link:hover{opacity:1;background:rgba(255,255,255,.1)}
+.header.is-light .nav-link:hover{background:rgba(11,18,32,.05)}
+.dd{position:relative}
+.dd-menu{position:absolute;top:100%;left:50%;width:320px;padding-top:12px;opacity:0;visibility:hidden;transform:translate(-50%,4px);transition:all .2s}
+.dd:hover .dd-menu,.dd:focus-within .dd-menu{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.dd-menu::before{content:"";position:absolute;top:6px;left:50%;width:12px;height:12px;background:#fff;border-radius:2px;transform:translateX(-50%) rotate(45deg)}
+.dd-menu ul{position:relative;padding:8px;border-radius:16px;background:#fff;color:var(--ink);box-shadow:0 24px 60px -20px rgba(11,18,32,.45)}
+.dd-menu a{display:flex;align-items:center;gap:12px;padding:12px;border-radius:12px;transition:background-color .2s}
+.dd-menu a:hover{background:var(--paper)}
+.dd-ico{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:8px;background:var(--navy-900);color:#fff;transition:background-color .2s}
+.dd-menu a:hover .dd-ico{background:var(--orange)}
+.dd-menu b{display:block;font-size:14px;font-weight:600}
+.dd-menu small{display:block;font-size:12px;color:var(--ink-muted)}
+.header-actions{display:flex;align-items:center;gap:8px;justify-self:end}
+.header-phone{display:none;align-items:center;gap:8px;height:36px;padding:0 12px;border-radius:999px;font-size:13px;font-weight:500;opacity:.82;transition:opacity .3s}
+.header-phone:hover{opacity:1}
+.header .btn-book{display:none;padding:6px 6px 6px 20px;font-size:13px}
+@media(min-width:768px){.header-phone{display:flex}.header .btn-book{display:inline-flex}}
+.header.is-light .btn-book{background:var(--navy-900);color:#fff}
+.burger{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%}
+.burger span{display:block;height:1px;background:currentColor;transition:transform .3s,width .3s}
+.burger .lines{display:flex;flex-direction:column;gap:5px;align-items:flex-end}
+.burger .lines span:first-child{width:24px}.burger .lines span:last-child{width:16px}
+.menu-open .burger .lines span:first-child{transform:translateY(3px) rotate(45deg);width:20px}
+.menu-open .burger .lines span:last-child{transform:translateY(-3px) rotate(-45deg);width:20px}
+@media(min-width:1024px){.burger{display:none}}
+.mobile-menu{position:fixed;inset:0;z-index:-1;overflow-y:auto;background:var(--paper);opacity:0;pointer-events:none;transition:opacity .5s}
+.menu-open .mobile-menu{opacity:1;pointer-events:auto}
+.mobile-menu nav{display:flex;flex-direction:column;min-height:100%;max-width:36rem;margin:0 auto;padding:112px 28px 32px}
+.mobile-menu nav>a{display:flex;align-items:center;justify-content:space-between;padding:16px 0;border-bottom:1px solid var(--paper-200);font-size:22px;font-weight:600;letter-spacing:-.02em}
+.mobile-menu .sub a{display:block;padding:8px 0 8px 16px;border-bottom:0;font-size:15px;font-weight:500;color:var(--ink-soft)}
+.mobile-menu .sub{padding:8px 0;border-bottom:1px solid var(--paper-200)}
+.mobile-menu .btn{justify-content:center;margin-top:32px;padding:16px 24px}
+.mobile-menu .hotline{margin-top:16px;text-align:center;font-size:14px;color:var(--ink-soft)}
+.mobile-menu .hotline a{font-weight:600;color:var(--ink)}
+
+/* ---------- hero (Tết edition) ---------- */
+.hero{position:relative;height:100vh;height:100svh;min-height:680px;max-height:1080px;overflow:hidden;color:#fff4dc;background:#9c0e17 linear-gradient(180deg,#ac131c 0%,#9c0e17 55%,#7a0910 100%)}
+.hero-inner{position:relative;z-index:2;display:flex;flex-direction:column;height:100%}
+.hero-grid{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center;gap:clamp(32px,6vw,104px);padding-top:clamp(6.5rem,13svh,8.5rem);padding-bottom:clamp(1rem,3svh,2rem)}
+
+/* arch with the photo slideshow */
+.hero-stage{position:relative;justify-self:center;animation:fadeIn 1s .1s both}
+.hero-arch{position:relative;height:min(66svh,640px);aspect-ratio:4/5}
+.arch-frame{position:absolute;inset:0;padding:6px;border:1.5px solid #e6b964;border-radius:999px 999px 6px 6px}
+.arch-window{position:relative;width:100%;height:100%;overflow:hidden;border-radius:999px 999px 2px 2px;background:#5a040a}
+.arch-window::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(to top,rgba(70,4,8,.35),transparent 35%);pointer-events:none}
+.hero-slide{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease-out}
+.hero-slide.is-active{opacity:1}
+.hero-slide img{width:100%;height:100%;object-fit:cover}
+.hero-slide.is-active img{animation:kenburns 10s ease-out forwards}
+.arch-blossom{position:absolute;top:-7%;left:-18%;z-index:3;width:64%;pointer-events:none}
+
+/* copy */
+.hero-copy{display:flex;flex-direction:column;align-items:flex-start;text-align:left;animation:fadeUp .9s .2s both}
+.hero-tags{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#f2c55c}
+.hero-tags::before{content:"";width:28px;height:1px;background:currentColor}
+.hero-tags i{width:3px;height:3px;border-radius:50%;background:currentColor;opacity:.7}
+.hero h1{margin-top:22px;font-family:"Playfair Display",Georgia,serif;font-size:clamp(2.1rem,min(4vw,7svh),4.25rem);font-weight:700;line-height:1.12;letter-spacing:-.01em;color:#fff4dc;text-wrap:balance}
+.hero h1 em{display:block;font-style:italic;color:#f2c55c}
+.hero-lead{max-width:30rem;margin-top:24px;font-size:clamp(15px,1.2vw,17px);line-height:1.7;color:rgba(255,236,205,.82)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.btn-gold{padding:6px 6px 6px 24px;background:#f2c55c;color:#4a070b;font-weight:600}
+.btn-gold:hover{background:#ffd877}
+.btn-gold .dot{background:#9c0e17;color:#ffe3a3}
+.btn-ghost-gold{padding:12px 22px;border:1px solid rgba(255,214,140,.45);color:#ffe3a3;font-weight:600}
+.btn-ghost-gold:hover{background:#ffe3a3;border-color:#ffe3a3;color:#7a0a10}
+.btn-gold:focus-visible,.btn-ghost-gold:focus-visible,.hero-dot:focus-visible,.hero-scroll:focus-visible{outline:2px solid #ffe3a3;outline-offset:3px}
+
+/* decorations */
+.hero-lantern{position:absolute;top:clamp(84px,11svh,104px);right:clamp(16px,4vw,72px);z-index:1;width:clamp(64px,7vw,112px);transform-origin:50% 0;animation:sway 4.5s ease-in-out infinite alternate}
+
+/* bottom bar */
+.hero-bar{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px 0 22px;border-top:1px solid rgba(255,214,140,.18);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,228,180,.7)}
+.hero-dots{display:flex;gap:8px}
+.hero-dot{padding:21px 0}
+.hero-dot span{position:relative;display:block;width:48px;height:2px;overflow:hidden;border-radius:2px;background:rgba(255,228,180,.25);transition:background-color .3s}
+.hero-dot:hover span{background:rgba(255,228,180,.5)}
+.hero-dot.is-done span::after{content:"";position:absolute;inset:0;background:rgba(255,228,180,.75)}
+.hero-dot.is-active span::after{content:"";position:absolute;inset:0;background:#f2c55c;transform-origin:left;animation:progress 6s linear both}
+.hero-scroll{display:flex;align-items:center;gap:8px;transition:color .3s}
+.hero-scroll:hover{color:#ffe3a3}
+
+@media(max-width:1023px){
+  .hero{height:auto;max-height:none;min-height:100svh}
+  .hero-grid{grid-template-columns:1fr;gap:48px;padding-top:120px;padding-bottom:24px}
+  .hero-stage{order:2;justify-self:center}
+  .hero-arch{height:min(480px,62vh)}
+}
+@media(max-width:767px){.hero-scroll{display:none}.hero-bar{justify-content:center}.hero-dot span{width:40px}}
+@media(max-width:639px){
+  .hero-grid{padding-top:108px}
+  .hero-arch{height:auto;width:min(82vw,340px)}
+  .hero-tags{gap:8px;font-size:10.5px;letter-spacing:.1em}
+  .hero-tags::before{width:18px}
+  .arch-blossom{left:-8%;width:56%}
+  .hero-lantern{display:none}
+}
+
+/* ---------- showreel ---------- */
+.showreel{background:var(--paper)}
+.showreel-head{display:flex;flex-direction:column;gap:24px;margin-bottom:32px}
+@media(min-width:640px){.showreel-head{flex-direction:row;align-items:center;justify-content:space-between}}
+.showreel-head p{max-width:24rem;font-size:15px;line-height:1.65;color:var(--ink-soft);text-align:justify}
+.reel{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:16px;background:var(--navy-950);box-shadow:0 30px 60px -30px rgba(11,18,32,.45)}
+@media(min-width:640px){.reel{aspect-ratio:16/9;border-radius:24px}}
+@media(min-width:1024px){.reel{aspect-ratio:2/1}}
+.reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.reel-cover{position:absolute;inset:0;display:block;width:100%;text-align:left;color:#fff}
+.reel-cover::before{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(7,12,22,.75),transparent 55%)}
+.reel-play{position:absolute;top:50%;left:50%;display:flex;align-items:center;justify-content:center;width:96px;height:96px;border-radius:50%;background:rgba(255,255,255,.2);transform:translate(-50%,-50%);backdrop-filter:blur(4px);transition:opacity .5s,background-color .5s,transform .5s}
+.reel-play::before{content:"";position:absolute;inset:0;border-radius:50%;background:rgba(255,255,255,.3);animation:ripple 2.6s ease-out infinite}
+.reel:hover .reel-play{background:var(--orange);transform:translate(-50%,-50%) scale(1.1)}
+.reel.is-playing .reel-play{opacity:0}
+.reel-caption{position:absolute;left:0;bottom:0;padding:32px}
+.reel-caption small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+.reel-caption strong{display:block;margin-top:4px;font-size:clamp(1.25rem,2.4vw,1.875rem);font-weight:600;letter-spacing:-.02em}
+.reel-ctrl{position:absolute;right:24px;bottom:24px;z-index:2;display:flex;gap:8px}
+.reel-ctrl button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:40px;height:40px;padding:0 12px;border-radius:999px;background:rgba(7,12,22,.6);font-size:12px;font-weight:500;color:#fff;transition:background-color .3s,color .3s}
+.reel-ctrl button:hover{background:#fff;color:var(--navy-900)}
+@media(max-width:639px){.reel-play{width:64px;height:64px}.reel-caption{padding:20px;max-width:55%}.reel-ctrl{right:16px;bottom:20px}.reel-ctrl .lbl{display:none}}
+
+/* Tết lanterns hanging from the top edge of the showreel section */
+.section.showreel{position:relative;padding-top:clamp(140px,22vw,330px)}
+.lanterns{position:absolute;top:0;left:0;right:0;pointer-events:none}
+.lanterns svg{position:absolute;top:0;height:auto;overflow:visible}
+.lanterns .lt-left{left:2%;width:clamp(170px,30vw,460px)}
+.lanterns .lt-right{right:2%;width:clamp(165px,29vw,440px)}
+.lanterns .goat{position:absolute;top:clamp(14px,2.6vw,44px);left:50%;width:clamp(96px,22vw,340px);height:auto;opacity:.95;transform:translateX(-50%);animation:goatFloat 6s ease-in-out infinite alternate}
+@keyframes goatFloat{from{transform:translate(-50%,0)}to{transform:translate(-50%,8px)}}
+@media(max-width:639px){.lanterns .lt-left{left:0;width:36vw}.lanterns .lt-right{right:0;width:35vw}.lanterns .goat{width:24vw;top:16px}}
+/* red auspicious clouds along the bottom edge of the showreel section */
+.section.showreel{padding-bottom:clamp(110px,12vw,190px)}
+.reel-clouds{position:absolute;left:0;bottom:0;width:100%;height:clamp(90px,10.5vw,160px);pointer-events:none}
+.reel-clouds .flower{animation:spinSlow 24s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+.lanterns .str{stroke:#c8962f;stroke-width:2;fill:none}
+.sway{transform-box:fill-box;transform-origin:50% 0;animation:sway 5s ease-in-out var(--sd,0s) infinite alternate}
+.sparkle{fill:#d9a93f;transform-box:fill-box;transform-origin:center;animation:twinkle 2.6s ease-in-out var(--sd,0s) infinite}
+@keyframes sway{from{transform:rotate(-2.2deg)}to{transform:rotate(2.2deg)}}
+@keyframes twinkle{0%,100%{opacity:.3;transform:scale(.7)}50%{opacity:1;transform:scale(1)}}
+
+/* red/gold wave arches: top edge flipped, bottom edge as-is */
+.section.about{position:relative;padding-top:calc(clamp(60px,9vw,130px) + 3.5rem);padding-bottom:calc(clamp(60px,9vw,130px) + 3.5rem)}
+.about-arches{position:absolute;left:0;width:100%;height:clamp(60px,9vw,130px);pointer-events:none}
+.about-arches.top{top:0}
+.about-arches.bottom{bottom:0}
+.about-knot{position:absolute;left:50%;top:calc(clamp(60px,9vw,130px) - 34px);width:clamp(64px,6.4vw,104px);height:auto;transform:translateX(-50%);pointer-events:none;filter:drop-shadow(0 8px 14px rgba(120,70,10,.28))}
+.about-knot .knot-sway{transform-box:view-box;transform-origin:60px 0;animation:knotSway 5s ease-in-out infinite}
+@keyframes knotSway{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(2.5deg)}}
+@media(max-width:1023px){.about-knot{display:none}}
+@media(prefers-reduced-motion:reduce){.about-knot .knot-sway{animation:none}}
+
+/* ---------- about ---------- */
+.about{background:#fff;overflow:hidden}
+.about-grid{display:grid;gap:56px}
+@media(min-width:1024px){.about-grid{grid-template-columns:1.1fr 1fr;gap:80px;align-items:center}}
+.about-lead{max-width:34rem;margin-top:24px;font-size:16px;line-height:1.7;color:var(--ink-soft);text-align:justify}
+.about-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.about-cta .btn-arrow{padding-left:20px;font-size:13px}
+.about-cta .btn-line{font-size:13px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:32px 24px;margin-top:56px;padding-top:40px;border-top:1px solid var(--paper-200)}
+@media(min-width:640px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stats dd{margin:0;font-size:clamp(2.25rem,3.4vw,3rem);font-weight:700;line-height:1.18;letter-spacing:-.03em;color:var(--navy-900)}
+.stats dt{margin-top:8px;font-size:14px;line-height:1.5;color:var(--ink-soft)}
+.about-media{position:relative;aspect-ratio:1/1;max-width:640px;width:100%;margin:0 auto}
+.about-media .big{position:absolute;top:0;right:0;width:68%;aspect-ratio:4/5;overflow:hidden;border-radius:16px;box-shadow:0 30px 60px -30px rgba(11,18,32,.45)}
+.about-media .small{position:absolute;left:0;bottom:0;width:52%;aspect-ratio:1/1;overflow:hidden;border-radius:16px;border:6px solid #fff;box-shadow:0 30px 60px -30px rgba(11,18,32,.45)}
+.about-media img{width:100%;height:100%;object-fit:cover}
+.about-media .num{position:absolute;top:8%;right:calc(68% + 1.5rem);font-size:clamp(4.5rem,7vw,7rem);font-weight:700;line-height:1;letter-spacing:-.03em;color:var(--paper-200);user-select:none}
+@media(max-width:1023px){.about-media .num{display:none}}
+
+/* ---------- services ---------- */
+.services{position:relative;overflow:hidden;background:#8e0c14 url("images/services-bg.png") left top/cover no-repeat;color:#fff}
+.services::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(70,0,8,.15) 0%,rgba(70,0,8,.25) 60%,rgba(70,0,8,.5) 100%),linear-gradient(90deg,rgba(70,0,8,.35) 0%,transparent 45%)}
+.services::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>")}
+.services .wrap{position:relative;z-index:1}
+.svc-fans{position:absolute;top:clamp(16px,2.4vw,40px);left:50%;z-index:1;width:clamp(170px,21vw,330px);height:auto;transform:translateX(-50%);pointer-events:none;filter:drop-shadow(0 14px 22px rgba(50,0,6,.45));animation:fansFloat 6s ease-in-out infinite}
+@keyframes fansFloat{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(-6px)}}
+@media(max-width:1023px){.svc-fans{display:none}}
+@media(prefers-reduced-motion:reduce){.svc-fans{animation:none}}
+.services h2 .accent{background:linear-gradient(180deg,#fff0b8,#f2c14e 60%,#e09a2a);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-shadow:none}
+.services h2{text-shadow:0 2px 18px rgba(60,0,8,.35)}
+.services-head{display:flex;flex-direction:column;gap:24px}
+@media(min-width:1024px){.services-head{flex-direction:row;align-items:center;justify-content:space-between;gap:64px}}
+.services-tag{display:flex;flex-direction:column;align-items:center;width:fit-content}
+.services-tag p{display:flex;align-items:center;gap:12px;font-size:clamp(1rem,1.5vw,1.25rem);font-weight:700;letter-spacing:.22em;text-transform:uppercase}
+.services-tag p::before{content:"";width:32px;height:2px;background:var(--orange)}
+.services-tag .btn{margin-top:20px;padding:10px 20px;border:1px solid rgba(255,255,255,.25);font-size:13px}
+.services-tag .btn:hover{background:#fff;border-color:#fff;color:var(--navy-900)}
+.sheet{margin-top:48px;padding:16px;border:1px solid rgba(255,215,122,.3);border-radius:24px;background:rgba(80,4,14,.55);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 30px 70px -30px rgba(40,0,6,.6)}
+@media(min-width:640px){.sheet{padding:24px}}
+@media(min-width:1024px){.sheet{padding:32px}}
+.sheet-meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-bottom:24px;padding-bottom:20px;border-bottom:1px dashed rgba(255,255,255,.15);font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.45)}
+.sheet-meta b{font-weight:400;color:rgba(255,255,255,.8)}
+.sheet-meta em{font-style:normal;color:var(--orange)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:32px 12px}
+@media(min-width:640px){.cards{gap:40px 20px}}
+@media(min-width:1024px){.cards{grid-template-columns:repeat(3,1fr);gap:48px 24px}}
+.card{display:flex;flex-direction:column}
+.card>a{flex:1;display:block}
+.card-img{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:8px;background:var(--navy-900);box-shadow:0 0 0 1px rgba(255,255,255,.15);transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.card-img img{width:100%;height:100%;object-fit:cover;filter:grayscale(1);transition:filter .7s,transform .7s}
+.card:hover .card-img{transform:translateY(-4px);box-shadow:0 0 0 1px rgba(248,104,8,.7),0 24px 50px -24px rgba(248,104,8,.55)}
+.card:hover .card-img img{filter:none;transform:scale(1.05)}
+.card h3{margin-top:16px;font-size:clamp(15px,1.4vw,18px);font-weight:700;line-height:1.35;letter-spacing:-.02em;transition:color .3s}
+.card:hover h3{color:var(--orange)}
+.card p{margin-top:4px;font-size:14px;line-height:1.6;color:rgba(255,255,255,.55)}
+.card-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;margin-top:16px;padding-top:16px;border-top:1px dashed rgba(255,255,255,.12)}
+.card-foot .btn{gap:6px;padding:7px 14px;font-size:11px;font-weight:600}
+.card-more{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:rgba(255,255,255,.7);transition:color .3s}
+.card-more:hover{color:var(--orange)}
+.card-more svg{transition:transform .3s}
+.card-more:hover svg{transform:translateX(2px)}
+@media(max-width:639px){.card p,.card-more{display:none}}
+
+/* ---------- process ---------- */
+.process{--pw:calc(100vw * 130 / 1440);position:relative;background:#fff}
+.section.process{padding-top:calc(var(--pw) + 3rem);padding-bottom:calc(var(--pw) + 3rem)}
+.proc-wave{position:absolute;left:0;display:block;width:100%;height:auto;aspect-ratio:1440/130;pointer-events:none}
+.proc-wave.top{top:0}
+.proc-wave.bottom{bottom:0}
+.proc-deco{position:absolute;z-index:1;height:auto;pointer-events:none;user-select:none}
+.proc-deco.left{left:0;bottom:var(--pw);width:clamp(110px,13vw,210px)}
+.proc-deco.right{right:0;top:var(--pw);width:clamp(130px,17vw,280px)}
+.process-grid{position:relative;z-index:2}
+@media(max-width:1023px){.proc-deco{opacity:.55}}
+.process-grid{display:grid;gap:48px}
+@media(min-width:1024px){.process-grid{grid-template-columns:5fr 7fr;gap:80px}}
+@media(min-width:1024px){.process-intro{position:sticky;top:128px;align-self:start}}
+.process-intro p{max-width:26rem;margin-top:24px;font-size:16px;line-height:1.7;color:var(--ink-soft);text-align:justify}
+.process-intro .btn{margin-top:28px;padding-left:20px;font-size:13px}
+.steps{border-top:1px solid var(--paper-200)}
+.step{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:28px 0;border-bottom:1px solid var(--paper-200)}
+@media(min-width:640px){.step{grid-template-columns:120px 1fr}}
+.step-num{align-self:center;font-size:clamp(2rem,3vw,2.75rem);font-weight:700;line-height:1;letter-spacing:-.03em;color:var(--paper-200);transition:color .4s}
+.step:hover .step-num{color:var(--orange)}
+.step h3{font-size:clamp(1.05rem,1.5vw,1.25rem);font-weight:600;letter-spacing:-.02em}
+.step p{margin-top:8px;font-size:14px;line-height:1.7;color:var(--ink-soft)}
+
+/* ---------- partners ---------- */
+.partners{padding:56px 0 64px;background:#8b0610 url("images/partners-bg.png") center/cover no-repeat;overflow:hidden}
+.partners h2{color:#fff;text-shadow:0 2px 14px rgba(40,0,4,.5);text-align:center;font-size:clamp(1.1rem,1.8vw,1.5rem);font-weight:700;letter-spacing:-.01em;text-transform:uppercase}
+.marquee{margin-top:44px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marquee-track{display:flex;width:max-content;animation:marquee 40s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-track li{display:flex;align-items:center;justify-content:center;width:clamp(170px,18vw,260px);padding:6px 10px}
+.marquee-track img{box-sizing:border-box;width:100%;height:clamp(64px,6vw,80px);padding:14px 22px;object-fit:contain;background:#fffaf0;border:1px solid rgba(233,169,58,.7);border-radius:14px;box-shadow:0 10px 24px -12px rgba(40,0,4,.6);transition:transform .3s}
+.marquee-track li:hover img{transform:scale(1.06)}
+
+/* ---------- CTA + footer ---------- */
+.footer{position:relative;isolation:isolate;background:#d8202c url("images/footer-fireworks.png") center/cover no-repeat;color:rgba(255,255,255,.82)}
+.footer::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(110,6,18,.05) 0%,rgba(110,6,18,.28) 45%,rgba(90,4,14,.55) 100%),linear-gradient(90deg,transparent 55%,rgba(150,10,25,.25) 100%)}
+.footer-plum{position:absolute;top:0;right:0;width:clamp(200px,26vw,440px);height:auto;pointer-events:none;user-select:none}
+.cta{position:relative;isolation:isolate;overflow:hidden;border-bottom:1px solid rgba(255,230,170,.25);padding:72px 0}
+.cta-inner{display:grid;justify-items:center;gap:28px;text-align:center}
+.cta h2{font-size:clamp(2.2rem,4.2vw,3.5rem);font-weight:700;line-height:1.18;letter-spacing:-.03em;color:#fff;text-wrap:balance;text-shadow:0 2px 20px rgba(90,0,10,.45)}
+.cta h2 .accent{color:#ffd77a;background:linear-gradient(180deg,#fff0b8,#f2c14e 60%,#e09a2a);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-shadow:none;filter:drop-shadow(0 2px 10px rgba(90,0,10,.35))}
+.cta-btns{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.cta-btns .btn-arrow{padding-left:22px}
+.cta-btns .btn-ghost{gap:10px;padding:10px 22px;font-weight:600;background:rgba(110,6,18,.35)}
+.cta-btns .btn-ghost svg{color:#ffd77a}
+.cta-mail{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 8px;font-size:14px;color:rgba(255,255,255,.85)}
+.cta-mail svg{color:#ffd77a}
+.cta-mail a{font-weight:600;color:#fff}
+.cta-mail a:hover{color:#ffd77a}
+.footer-grid{display:grid;gap:48px;padding-top:64px;padding-bottom:64px}
+@media(min-width:640px){.footer-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.footer-grid{display:flex;justify-content:space-between;gap:40px}}
+.footer-brand{max-width:320px}
+.footer-brand .logo-f{display:block;height:64px;width:auto}
+.footer-brand p{margin-top:20px;font-size:14px;line-height:1.7}
+.footer-brand .mst{margin-top:12px}
+.footer-brand .mst b{color:#fff;font-weight:600}
+.socials{display:flex;gap:12px;margin-top:24px}
+.socials a{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;transition:background-color .3s}
+.socials a:hover{background:#e9a93a}
+.footer h3{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#fff}
+.footer-links{margin-top:20px;font-size:14px}
+.footer-links li+li{margin-top:12px}
+.footer-links a{transition:color .3s}
+.footer-links a:hover{color:#fff}
+.footer-map{width:100%;margin-top:20px}
+@media(min-width:1024px){.footer-map-col{width:360px}}
+.map{position:relative;height:200px;overflow:hidden;border-radius:16px;background:var(--navy-800);box-shadow:0 0 0 1px rgba(255,255,255,.1)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.3) invert(.9) hue-rotate(180deg)}
+.map-open{position:absolute;top:12px;left:12px;z-index:1;display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:8px;background:#fff;font-size:12px;font-weight:500;color:#1a73e8;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.contact-list{margin-top:20px;font-size:14px}
+.contact-list li{display:flex;gap:12px}
+.contact-list li+li{margin-top:12px}
+.contact-list svg{width:18px;height:18px;margin-top:2px;color:#ffd77a}
+.contact-list a:hover{color:#fff}
+@media(min-width:1024px){.footer-contact{max-width:300px}}
+.footer-bottom{border-top:1px solid rgba(255,230,170,.25)}
+.footer-bottom .wrap{display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:12px;padding-top:24px;padding-bottom:24px;font-size:12px}
+@media(min-width:1024px){.footer-bottom .wrap{flex-direction:row}}
+.footer-bottom nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 24px}
+.footer-bottom a:hover{color:#fff}
+
+/* ---------- floating buttons ---------- */
+.float{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:40;display:flex;flex-direction:column;gap:10px;opacity:0;transform:translateY(24px);pointer-events:none;transition:opacity .5s,transform .5s}
+.float.is-on,.to-top.is-on{opacity:1;transform:none;pointer-events:auto}
+.float a{position:relative;display:flex;align-items:center;justify-content:flex-end;gap:12px}
+.float .tip{padding:6px 12px;border-radius:999px;background:var(--navy-900);font-size:12px;color:#fff;white-space:nowrap;opacity:0;transform:translateX(8px);pointer-events:none;transition:all .3s}
+.float a:hover .tip{opacity:1;transform:none}
+.float .fab{position:relative;display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;color:#fff;box-shadow:0 10px 30px -10px rgba(11,18,32,.45);transition:transform .3s}
+.float a:hover .fab{transform:scale(1.05)}
+.fab-messenger{background:linear-gradient(135deg,#00b2ff,#006aff)}
+.fab-zalo{background:#0068ff}
+.fab-call{background:var(--orange)}
+.fab-call::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:50%;background:rgba(248,104,8,.5);animation:ripple 3s ease-out infinite}
+.to-top{position:fixed;left:max(16px,env(safe-area-inset-left));bottom:max(16px,env(safe-area-inset-bottom));z-index:40;display:flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid rgba(255,255,255,.6);border-radius:50%;background:rgba(255,255,255,.7);color:var(--ink);box-shadow:0 10px 30px -10px rgba(11,18,32,.3);backdrop-filter:blur(12px);opacity:0;transform:translateY(16px);pointer-events:none;transition:all .5s}
+.to-top:hover{background:var(--navy-900);color:#fff}
+
+/* ---------- keyframes ---------- */
+@keyframes heroIn{from{opacity:0;transform:scale(1.06)}to{opacity:1;transform:none}}
+@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.08)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes wordIn{from{opacity:0;filter:blur(8px);transform:translateY(.35em)}to{opacity:1;filter:none;transform:none}}
+@keyframes progress{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes ripple{from{opacity:.8;transform:scale(1)}to{opacity:0;transform:scale(1.6)}}
+@keyframes marquee{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua đến nội dung chính</a>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <div class="header-bar">
+    <a class="logo" href="#top" aria-label="Trần Duy Media – Trang chủ">
+      <img class="logo-light" src="images/brand/logo-light.webp" alt="Trần Duy Media">
+      <img class="logo-dark" src="images/brand/logo.webp" alt="" aria-hidden="true">
+    </a>
+
+    <nav class="nav" aria-label="Điều hướng chính">
+      <a class="nav-link" href="https://tranduymedia.com/gioi-thieu">Về chúng tôi</a>
+      <div class="dd">
+        <a class="nav-link" href="#dich-vu" aria-haspopup="true">Video &amp; Hình ảnh
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+        </a>
+        <div class="dd-menu">
+          <ul>
+            <li><a href="https://tranduymedia.com/dich-vu/san-xuat-video-short">
+              <span class="dd-ico"><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg></span>
+              <span><b>Sản xuất video short marketing</b><small>TikTok, Reels, Shorts</small></span></a></li>
+            <li><a href="https://tranduymedia.com/dich-vu/san-xuat-itvc-viral">
+              <span class="dd-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3"/></svg></span>
+              <span><b>Sản xuất iTVC, Viral</b><small>Quảng cáo online 15–60s</small></span></a></li>
+            <li><a href="https://tranduymedia.com/dich-vu/phim-doanh-nghiep-su-kien">
+              <span class="dd-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></span>
+              <span><b>Sản xuất phim doanh nghiệp, sự kiện</b><small>Doanh nghiệp, talkshow, sự kiện</small></span></a></li>
+            <li><a href="https://tranduymedia.com/dich-vu/chup-anh-quang-cao">
+              <span class="dd-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.5"/></svg></span>
+              <span><b>Chụp ảnh quảng cáo</b><small>Sản phẩm, concept, key visual</small></span></a></li>
+          </ul>
+        </div>
+      </div>
+      <a class="nav-link" href="https://tranduymedia.com/dich-vu/cho-thue-studio">Cho thuê studio</a>
+      <a class="nav-link" href="#lien-he">Liên hệ</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="header-phone" href="tel:+84971542026">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+        097 154 2026
+      </a>
+      <a class="btn btn-white btn-book" href="#lien-he">Đặt lịch
+        <span class="dot"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </a>
+      <button class="burger" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="lines"><span></span><span></span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- mobile menu -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <nav aria-label="Điều hướng mobile">
+      <a href="https://tranduymedia.com/gioi-thieu">Về chúng tôi</a>
+      <a href="#dich-vu">Video &amp; Hình ảnh</a>
+      <div class="sub">
+        <a href="https://tranduymedia.com/dich-vu/san-xuat-video-short">Sản xuất video short marketing</a>
+        <a href="https://tranduymedia.com/dich-vu/san-xuat-itvc-viral">Sản xuất iTVC, Viral</a>
+        <a href="https://tranduymedia.com/dich-vu/phim-doanh-nghiep-su-kien">Sản xuất phim doanh nghiệp, sự kiện</a>
+        <a href="https://tranduymedia.com/dich-vu/chup-anh-quang-cao">Chụp ảnh quảng cáo</a>
+      </div>
+      <a href="https://tranduymedia.com/dich-vu/cho-thue-studio">Cho thuê studio</a>
+      <a href="#lien-he">Liên hệ</a>
+      <a class="btn btn-navy" href="#lien-he">Đặt lịch tư vấn miễn phí</a>
+      <p class="hotline">Hotline: <a href="tel:+84971542026">097 154 2026</a></p>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top" data-theme="dark">
+
+    <!-- red lantern (top right) -->
+    <svg class="hero-lantern" viewBox="0 0 160 270" aria-hidden="true">
+      <defs>
+        <radialGradient id="lanRed" cx="38%" cy="35%" r="70%">
+          <stop offset="0" stop-color="#ff6a4a"/><stop offset=".45" stop-color="#d8161e"/><stop offset="1" stop-color="#7c050c"/>
+        </radialGradient>
+        <linearGradient id="lanGold" x1="0" x2="1">
+          <stop offset="0" stop-color="#9a6a22"/><stop offset=".5" stop-color="#ffe3a0"/><stop offset="1" stop-color="#9a6a22"/>
+        </linearGradient>
+      </defs>
+      <path d="M80 0V34" stroke="#d9a94a" stroke-width="2"/>
+      <rect x="54" y="32" width="52" height="13" rx="3" fill="url(#lanGold)"/>
+      <ellipse cx="80" cy="117" rx="74" ry="72" fill="url(#lanRed)"/>
+      <g fill="none" stroke="#ffc56e" stroke-opacity=".55" stroke-width="2">
+        <ellipse cx="80" cy="117" rx="52" ry="72"/><ellipse cx="80" cy="117" rx="27" ry="72"/><path d="M80 45V189"/>
+      </g>
+      <ellipse cx="54" cy="86" rx="16" ry="30" fill="#fff" opacity=".16"/>
+      <rect x="54" y="186" width="52" height="13" rx="3" fill="url(#lanGold)"/>
+      <path d="M80 199V212" stroke="#d9a94a" stroke-width="2"/>
+      <circle cx="80" cy="217" r="6" fill="#f2c55c"/>
+      <rect x="71" y="222" width="18" height="44" rx="5" fill="url(#lanGold)"/>
+      <path d="M75 230V262M80 230V264M85 230V262" stroke="#9a6a22" stroke-width="1.2"/>
+    </svg>
+
+
+
+    <div class="hero-inner">
+      <div class="wrap hero-grid">
+
+        <!-- arch with photo slideshow -->
+        <div class="hero-stage">
+          <div class="hero-arch">
+            <div class="arch-frame">
+              <div class="arch-window">
+                <div class="hero-slide is-active"><img src="images/bts/bts-02.webp" alt="Quay phim với máy cinema tại studio" style="object-position:center 40%"></div>
+                <div class="hero-slide"><img src="images/bts/bts-05.webp" alt="Ekip quay phim trên trường quay" loading="lazy"></div>
+                <div class="hero-slide"><img src="images/bts/bts-07.webp" alt="Hệ thống đèn và softbox tại Box Studio" loading="lazy"></div>
+                <div class="hero-slide"><img src="images/bts/bts-04.webp" alt="Setup ánh sáng Godox" loading="lazy"></div>
+              </div>
+            </div>
+
+            <!-- peach blossom branch over the arch -->
+            <svg class="arch-blossom" viewBox="0 0 300 190" aria-hidden="true">
+              <defs>
+                <g id="dao">
+                  <circle cx="0" cy="-7" r="7"/><circle cx="6.7" cy="-2.2" r="7"/><circle cx="4.1" cy="5.7" r="7"/><circle cx="-4.1" cy="5.7" r="7"/><circle cx="-6.7" cy="-2.2" r="7"/>
+                  <circle r="3" fill="#e0a43a"/>
+                </g>
+              </defs>
+              <g fill="none" stroke="#3e2216" stroke-linecap="round">
+                <path d="M0 30C60 44 110 62 160 72S250 96 300 132" stroke-width="5"/>
+                <path d="M92 58C102 38 116 26 134 18" stroke-width="3"/>
+                <path d="M178 78C190 58 206 50 224 46" stroke-width="3"/>
+                <path d="M236 102C244 122 248 138 252 156" stroke-width="3"/>
+              </g>
+              <g fill="#fff3dc">
+                <use href="#dao" x="134" y="18"/><use href="#dao" x="112" y="38"/><use href="#dao" x="60" y="40"/>
+                <use href="#dao" x="224" y="46"/><use href="#dao" x="200" y="62"/><use href="#dao" x="160" y="72"/>
+                <use href="#dao" x="252" y="156"/><use href="#dao" x="244" y="124"/><use href="#dao" x="282" y="120"/>
+                <use href="#dao" x="24" y="34"/>
+              </g>
+              <g fill="#f6d9b8"><circle cx="86" cy="50" r="4"/><circle cx="186" cy="64" r="4"/><circle cx="268" cy="112" r="3.5"/></g>
+            </svg>
+
+          </div>
+        </div>
+
+        <!-- copy -->
+        <div class="hero-copy">
+          <p class="hero-tags"><span>Video production</span><i></i><span>Studio</span><i></i><span>Photography</span></p>
+          <h1>Đối tác gia công video, hình ảnh <em>toàn diện cho doanh nghiệp</em></h1>
+          <p class="hero-lead">Hơn 10 năm sản xuất video marketing, iTVC, phim doanh nghiệp, chụp ảnh quảng cáo và cho thuê studio.</p>
+          <div class="hero-cta">
+            <button class="btn btn-gold" type="button" data-play-reel>Xem showreel 2026
+              <span class="dot"><svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg></span>
+            </button>
+            <a class="btn btn-ghost-gold" href="#lien-he">Đặt lịch tư vấn</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="hero-bar">
+          <div class="hero-dots">
+            <button class="hero-dot is-active" type="button" aria-label="Ảnh 1"><span></span></button>
+            <button class="hero-dot" type="button" aria-label="Ảnh 2"><span></span></button>
+            <button class="hero-dot" type="button" aria-label="Ảnh 3"><span></span></button>
+            <button class="hero-dot" type="button" aria-label="Ảnh 4"><span></span></button>
+          </div>
+          <a class="hero-scroll" href="#showreel">Cuộn xuống
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SHOWREEL ============ -->
+  <section class="section showreel" id="showreel" data-theme="light">
+    <!-- Tết lanterns (decorative) -->
+    <div class="lanterns" aria-hidden="true">
+      <svg width="0" height="0" style="position:absolute">
+        <defs>
+          <!-- striped cylinder lantern with knot -->
+          <g id="lt-cyl" fill="#c8962f" stroke="#c8962f">
+            <rect x="-13" y="0" width="26" height="9" rx="2" stroke="none"/>
+            <rect x="-38" y="9" width="76" height="104" rx="20" fill="none" stroke-width="3"/>
+            <path d="M-26 23H26M-34 35H34M-37 47H37M-37 59H37M-37 71H37M-37 83H37M-34 95H34M-26 105H26" stroke-width="2.5" stroke-linecap="round"/>
+            <rect x="-13" y="113" width="26" height="9" rx="2" stroke="none"/>
+            <path d="M0 122V134M0 162V174" stroke-width="2"/>
+            <g transform="translate(0 148) rotate(45)" fill="none"><rect x="-10" y="-10" width="20" height="20" rx="4" stroke-width="2.5"/><rect x="-4.5" y="-4.5" width="9" height="9" rx="1.5" stroke-width="2"/></g>
+            <circle cy="178" r="4" stroke="none"/>
+            <path d="M0 183L-8 210H8Z" stroke="none"/>
+          </g>
+          <!-- cream round lantern with red diamond -->
+          <g id="lt-cream" fill="#c8962f" stroke="#c8962f">
+            <rect x="-13" y="0" width="26" height="9" rx="2" stroke="none"/>
+            <ellipse cy="54" rx="46" ry="45" fill="#fff6e0" stroke-width="3"/>
+            <ellipse cy="54" rx="29" ry="45" fill="none" stroke-width="2"/>
+            <ellipse cy="54" rx="12" ry="45" fill="none" stroke-width="2"/>
+            <rect x="-15" y="39" width="30" height="30" transform="rotate(45 0 54)" fill="#b3141f" stroke-width="2.5"/>
+            <rect x="-4" y="50" width="8" height="8" transform="rotate(45 0 54)" stroke="none"/>
+            <rect x="-13" y="98" width="26" height="9" rx="2" stroke="none"/>
+            <path d="M0 107V124" stroke-width="2"/>
+            <circle cy="128" r="4.5" stroke="none"/>
+            <rect x="-4" y="134" width="8" height="30" rx="3" stroke="none"/>
+          </g>
+          <!-- outline round lantern with ribs -->
+          <g id="lt-ring" fill="#c8962f" stroke="#c8962f">
+            <rect x="-13" y="0" width="26" height="9" rx="2" stroke="none"/>
+            <g fill="none" stroke-width="2.5"><ellipse cy="42" rx="50" ry="33" stroke-width="3"/><ellipse cy="42" rx="33" ry="33"/><ellipse cy="42" rx="16" ry="33"/><path d="M0 9V75"/></g>
+            <rect x="-13" y="75" width="26" height="8" rx="2" stroke="none"/>
+            <path d="M0 83V96" stroke-width="2"/>
+            <rect x="-4" y="96" width="8" height="26" rx="3" stroke="none"/>
+          </g>
+          <!-- gold ball lantern with stripes and fringe -->
+          <g id="lt-goldball" fill="#c8962f" stroke="#c8962f">
+            <rect x="-13" y="0" width="26" height="9" rx="2" stroke="none"/>
+            <ellipse cy="46" rx="50" ry="37" stroke="none"/>
+            <path d="M-35 22H35M-44 34H44M-47 46H47M-44 58H44M-35 70H35" stroke="#fbf5e6" stroke-width="3" stroke-linecap="round"/>
+            <rect x="-16" y="83" width="32" height="8" rx="2" stroke="none"/>
+            <rect x="-16" y="91" width="32" height="3" stroke="none"/>
+            <path d="M-13 94V112M-6.5 94V112M0 94V124M6.5 94V112M13 94V112" stroke-width="2"/>
+            <circle cy="128" r="4" stroke="none"/>
+            <path d="M0 133L-7 156H7Z" stroke="none"/>
+          </g>
+          <!-- tall outline lantern -->
+          <g id="lt-tall" fill="#c8962f" stroke="#c8962f">
+            <rect x="-13" y="0" width="26" height="9" rx="2" stroke="none"/>
+            <rect x="-34" y="9" width="68" height="132" rx="16" fill="none" stroke-width="3"/>
+            <path d="M-24 22H24M-31 35H31M-33 48H33M-33 61H33M-33 74H33M-33 87H33M-33 100H33M-31 113H31M-24 128H24" stroke-width="2.5" stroke-linecap="round"/>
+            <rect x="-13" y="141" width="26" height="9" rx="2" stroke="none"/>
+            <path d="M0 150V168" stroke-width="2"/>
+            <circle cy="172" r="4" stroke="none"/>
+            <path d="M0 177L-7 200H7Z" stroke="none"/>
+          </g>
+          <!-- three stacked cream lanterns with coin -->
+          <g id="lt-stack" fill="#c8962f" stroke="#c8962f">
+            <rect x="-13" y="0" width="26" height="8" rx="2" stroke="none"/>
+            <ellipse cy="38" rx="44" ry="30" fill="#fff6e0" stroke-width="3"/>
+            <g fill="none" stroke-width="2"><ellipse cy="38" rx="28" ry="30"/><ellipse cy="38" rx="12" ry="30"/></g>
+            <rect x="-14" y="66" width="28" height="8" rx="2" stroke="none"/>
+            <ellipse cy="106" rx="38" ry="32" fill="#fff6e0" stroke-width="3"/>
+            <g fill="none" stroke-width="2"><ellipse cy="106" rx="24" ry="32"/><ellipse cy="106" rx="10" ry="32"/></g>
+            <rect x="-14" y="136" width="28" height="8" rx="2" stroke="none"/>
+            <ellipse cy="166" rx="28" ry="22" fill="#fff6e0" stroke-width="3"/>
+            <g fill="none" stroke-width="2"><ellipse cy="166" rx="17" ry="22"/><ellipse cy="166" rx="7" ry="22"/></g>
+            <rect x="-12" y="186" width="24" height="8" rx="2" stroke="none"/>
+            <path d="M0 194V205M0 223V232" stroke-width="2"/>
+            <circle cy="214" r="9" fill="none" stroke-width="2.5"/>
+            <rect x="-3.5" y="210.5" width="7" height="7" transform="rotate(45 0 214)" stroke="none"/>
+            <path d="M0 232L-7 256H7Z" stroke="none"/>
+          </g>
+          <!-- gold cylinder lantern with fringe -->
+          <g id="lt-cylgold" fill="#c8962f" stroke="#c8962f">
+            <rect x="-16" y="0" width="32" height="9" rx="2" stroke="none"/>
+            <rect x="-42" y="9" width="84" height="118" rx="18" stroke="none"/>
+            <path d="M-30 24H30M-36 37H36M-38 50H38M-38 63H38M-38 76H38M-38 89H38M-36 102H36M-30 115H30" stroke="#fbf5e6" stroke-width="3" stroke-linecap="round"/>
+            <rect x="-16" y="127" width="32" height="8" rx="2" stroke="none"/>
+            <rect x="-18" y="135" width="36" height="3" stroke="none"/>
+            <path d="M-15 138V160M-9 138V160M-3 138V160M3 138V160M9 138V160M15 138V160M0 160V172" stroke-width="2"/>
+            <circle cy="176" r="4" stroke="none"/>
+            <path d="M0 181L-8 206H8Z" stroke="none"/>
+          </g>
+          <path id="lt-star" d="M0-8L2.2-2.2 8 0 2.2 2.2 0 8-2.2 2.2-8 0-2.2-2.2Z"/>
+        </defs>
+      </svg>
+
+      <svg class="lt-left" viewBox="0 0 460 320">
+        <g transform="translate(55 0)"><g class="sway" style="--sd:-1s"><path class="str" d="M0 0V80"/><use href="#lt-cyl" y="80"/></g></g>
+        <g transform="translate(160 0)"><g class="sway" style="--sd:-3s"><path class="str" d="M0 0V60"/><use href="#lt-cream" y="60"/></g></g>
+        <g transform="translate(262 0)"><g class="sway" style="--sd:-2s"><path class="str" d="M0 0V18"/><use href="#lt-ring" y="18"/></g></g>
+        <g transform="translate(362 0)"><g class="sway" style="--sd:-4s"><path class="str" d="M0 0V70"/><use href="#lt-goldball" y="70"/></g></g>
+        <use class="sparkle" href="#lt-star" x="22" y="150" style="--sd:-.4s"/>
+        <use class="sparkle" href="#lt-star" x="112" y="186" style="--sd:-1.2s"/>
+        <use class="sparkle" href="#lt-star" x="212" y="226" style="--sd:-2s"/>
+        <use class="sparkle" href="#lt-star" x="312" y="96" style="--sd:-.8s"/>
+        <use class="sparkle" href="#lt-star" x="432" y="40" style="--sd:-1.6s"/>
+      </svg>
+
+      <img class="goat" src="images/goat-2027-gold.png" alt="" width="1376" height="768" loading="lazy">
+
+      <svg class="lt-right" viewBox="0 0 440 320">
+        <g transform="translate(70 0)"><g class="sway" style="--sd:-2.5s"><path class="str" d="M0 0V50"/><use href="#lt-tall" y="50"/></g></g>
+        <g transform="translate(205 0)"><g class="sway" style="--sd:-.5s"><path class="str" d="M0 0V22"/><use href="#lt-stack" y="22"/></g></g>
+        <g transform="translate(345 0)"><g class="sway" style="--sd:-3.5s"><path class="str" d="M0 0V100"/><use href="#lt-cylgold" y="100"/></g></g>
+        <use class="sparkle" href="#lt-star" x="18" y="30" style="--sd:-1s"/>
+        <use class="sparkle" href="#lt-star" x="138" y="70" style="--sd:-2.2s"/>
+        <use class="sparkle" href="#lt-star" x="138" y="262" style="--sd:-.6s"/>
+        <use class="sparkle" href="#lt-star" x="276" y="150" style="--sd:-1.8s"/>
+        <use class="sparkle" href="#lt-star" x="412" y="58" style="--sd:-1.3s"/>
+      </svg>
+    </div>
+
+    <!-- red auspicious clouds (bottom edge, decorative) -->
+    <svg class="reel-clouds" viewBox="0 0 1440 150" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs>
+        <g id="plum">
+          <circle cx="0" cy="-10" r="10"/><circle cx="9.5" cy="-3.1" r="10"/><circle cx="5.9" cy="8.1" r="10"/><circle cx="-5.9" cy="8.1" r="10"/><circle cx="-9.5" cy="-3.1" r="10"/>
+          <circle r="7" fill="#e8474a"/>
+          <circle r="3.2" fill="#f4c35a"/>
+          <g fill="#f4c35a"><circle cx="0" cy="-9" r="1.6"/><circle cx="8.5" cy="-2.8" r="1.6"/><circle cx="5.3" cy="7.3" r="1.6"/><circle cx="-5.3" cy="7.3" r="1.6"/><circle cx="-8.5" cy="-2.8" r="1.6"/></g>
+        </g>
+        <path id="goldCloud" d="M4 62H122C150 62 162 42 150 28 140 17 120 22 123 37 126 48 140 46 141 37M62 62C40 62 34 44 46 35 56 28 68 38 59 45M122 62C152 62 176 64 198 72"/>
+      </defs>
+
+      <!-- gold outline clouds floating above -->
+      <g fill="none" stroke="#d9a94a" stroke-width="3" stroke-linecap="round">
+        <use href="#goldCloud" transform="translate(30 4) scale(.85)"/>
+        <use href="#goldCloud" transform="translate(1410 0) scale(-.85 .85)"/>
+      </g>
+
+      <!-- back layer -->
+      <path fill="#dc3f3c" d="M0 150V96a44 44 0 0 1 80-26a52 52 0 0 1 98 6a40 40 0 0 1 72 18a30 30 0 0 1 56 10a36 36 0 0 1 64 4a40 40 0 0 1 74-2a34 34 0 0 1 62 6a46 46 0 0 1 86-6a40 40 0 0 1 76 4a36 36 0 0 1 68-2a44 44 0 0 1 82 0a38 38 0 0 1 70-4a40 40 0 0 1 74-6a46 46 0 0 1 86-12a50 50 0 0 1 96-10a54 54 0 0 1 104-8a50 50 0 0 1 96 10a49 49 0 0 1 96 16V150Z"/>
+
+      <!-- dark red cloud bands (centre) -->
+      <g fill="#7a0a10">
+        <rect x="630" y="74" width="150" height="8" rx="4"/>
+        <rect x="672" y="86" width="176" height="8" rx="4"/>
+        <rect x="612" y="98" width="120" height="8" rx="4"/>
+      </g>
+
+      <!-- front layer with gold rim -->
+      <path fill="#b8141c" stroke="#e8b65a" stroke-width="2.5" d="M0 150V122a30 30 0 0 1 56-14a40 40 0 0 1 76 2a34 34 0 0 1 64 12a28 28 0 0 1 52 6a32 32 0 0 1 60-4a26 26 0 0 1 48 8a30 30 0 0 1 56-8a28 28 0 0 1 52 6a34 34 0 0 1 64-10a30 30 0 0 1 56 8a26 26 0 0 1 48 4a24 24 0 0 1 44 0a28 28 0 0 1 52-4a30 30 0 0 1 56 2a34 34 0 0 1 64-8a30 30 0 0 1 56 6a36 36 0 0 1 68-10a40 40 0 0 1 76-8a38 38 0 0 1 72 6a32 32 0 0 1 60 10a36 36 0 0 1 68-12a40 40 0 0 1 76 0a36 36 0 0 1 68 10a26 26 0 0 1 48 0V152H0Z"/>
+
+      <!-- wave curls -->
+      <g fill="none" stroke="#8a0a12" stroke-width="3" stroke-linecap="round">
+        <path d="M282 146a18 18 0 0 1 36 0a12 12 0 0 1-24 0a6 6 0 0 1 12 0"/>
+        <path d="M690 148a18 18 0 0 1 36 0a12 12 0 0 1-24 0a6 6 0 0 1 12 0"/>
+        <path d="M1010 142a18 18 0 0 1 36 0a12 12 0 0 1-24 0a6 6 0 0 1 12 0"/>
+        <path d="M110 144a14 14 0 0 1 28 0a9 9 0 0 1-18 0a4 4 0 0 1 8 0"/>
+        <path d="M1300 146a14 14 0 0 1 28 0a9 9 0 0 1-18 0a4 4 0 0 1 8 0"/>
+      </g>
+
+      <!-- red plum blossoms -->
+      <g fill="#b8141c" stroke="#f3d08a" stroke-width="1.2">
+        <g transform="translate(150 74) scale(1.7)"><use class="flower" href="#plum"/></g>
+        <g transform="translate(1262 96) scale(1.35)"><use class="flower" href="#plum"/></g>
+        <g transform="translate(1330 62) scale(.8)"><use class="flower" href="#plum"/></g>
+        <g transform="translate(238 104) scale(.7)"><use class="flower" href="#plum"/></g>
+      </g>
+    </svg>
+
+    <div class="wrap">
+      <p class="eyebrow reveal">Showreel</p>
+      <div class="showreel-head">
+        <h2 class="h-section reveal" style="--d:80ms">TRAN DUY MEDIA</h2>
+        <p class="reveal" style="--d:160ms">Tổng hợp các dự án video marketing, iTVC, doanh nghiệp và sự kiện trong năm 2025 – 2026.</p>
+      </div>
+
+      <div class="reel reveal" id="reel">
+        <video src="media/showreel-1080.mp4" poster="media/showreel-poster.webp" muted loop playsinline preload="none"></video>
+        <button class="reel-cover" type="button" aria-label="Phát showreel">
+          <span class="reel-play"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg></span>
+          <span class="reel-caption">
+            <small>Tổng hợp dự án 2025 – 2026</small>
+            <strong>Showreel 2026</strong>
+          </span>
+        </button>
+        <div class="reel-ctrl">
+          <button type="button" data-reel="play" aria-label="Phát">
+            <svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg>
+          </button>
+          <button type="button" data-reel="mute" aria-label="Bật tiếng" aria-pressed="false">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="m22 9-6 6M16 9l6 6"/></svg>
+            <span class="lbl">Bật tiếng</span>
+          </button>
+          <button type="button" data-reel="full" aria-label="Xem toàn màn hình">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section about" data-theme="light">
+    <!-- hanging gold lucky knot (decorative), sits under the centre arch -->
+    <svg class="about-knot" viewBox="0 0 120 330" aria-hidden="true">
+      <defs>
+        <linearGradient id="knotGold" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#fbe2a0"/><stop offset=".45" stop-color="#e2ae52"/><stop offset="1" stop-color="#b37a26"/>
+        </linearGradient>
+        <g id="knotSq"><rect x="-19" y="-19" width="38" height="38" rx="3" fill="url(#knotGold)" stroke="#9c6618" stroke-width=".8"/><rect x="-15" y="-15" width="30" height="30" rx="2" fill="none" stroke="#fff3cf" stroke-opacity=".45" stroke-width=".8"/></g>
+        <g id="knotEnv"><rect x="-8" y="-10" width="16" height="20" rx="1.6" fill="url(#knotGold)" stroke="#9c6618" stroke-width=".7"/><path d="M-8 -6.5L0 -1L8 -6.5" fill="none" stroke="#9c6618" stroke-width=".9"/><circle cy="-1" r="1.7" fill="#c8102e"/></g>
+        <g id="knotFlower" fill="#c8102e"><circle cx="-2.2" cy="-2.2" r="1.9"/><circle cx="2.2" cy="-2.2" r="1.9"/><circle cx="-2.2" cy="2.2" r="1.9"/><circle cx="2.2" cy="2.2" r="1.9"/></g>
+      </defs>
+      <g class="knot-sway">
+        <!-- cord + top bead -->
+        <line x1="60" y1="0" x2="60" y2="60" stroke="#d9a441" stroke-width="2"/>
+        <rect x="53" y="20" width="14" height="24" rx="7" fill="url(#knotGold)" stroke="#9c6618" stroke-width=".8"/>
+        <path d="M53 26H67M53 38H67" stroke="#9c6618" stroke-width="1.2"/>
+        <!-- envelopes peeking out between the squares -->
+        <g transform="translate(30 84) rotate(-28)"><use href="#knotEnv"/></g>
+        <g transform="translate(90 84) rotate(28)"><use href="#knotEnv"/></g>
+        <g transform="translate(30 148) rotate(28)"><use href="#knotEnv"/></g>
+        <g transform="translate(90 148) rotate(-28)"><use href="#knotEnv"/></g>
+        <!-- four large squares forming the diamond knot -->
+        <g transform="translate(60 86) rotate(45)"><use href="#knotSq"/></g>
+        <g transform="translate(30 116) rotate(45)"><use href="#knotSq"/></g>
+        <g transform="translate(90 116) rotate(45)"><use href="#knotSq"/></g>
+        <g transform="translate(60 146) rotate(45)"><use href="#knotSq"/></g>
+        <use href="#knotFlower" transform="translate(60 72)"/>
+        <use href="#knotFlower" transform="translate(16 116)"/>
+        <use href="#knotFlower" transform="translate(104 116)"/>
+        <use href="#knotFlower" transform="translate(60 160)"/>
+        <!-- lower cord, bead and tassel -->
+        <line x1="60" y1="172" x2="60" y2="226" stroke="#d9a441" stroke-width="2"/>
+        <rect x="54" y="186" width="12" height="20" rx="6" fill="url(#knotGold)" stroke="#9c6618" stroke-width=".8"/>
+        <path d="M54 191H66M54 201H66" stroke="#9c6618" stroke-width="1"/>
+        <rect x="44" y="222" width="32" height="14" rx="3" fill="url(#knotGold)" stroke="#9c6618" stroke-width=".8"/>
+        <ellipse cx="60" cy="222" rx="16" ry="3.5" fill="#fbe2a0" stroke="#9c6618" stroke-width=".8"/>
+        <g stroke="url(#knotGold)" stroke-width="3.2" stroke-linecap="round">
+          <path d="M47 238V318M53 238V322M60 238V324M67 238V322M73 238V318"/>
+        </g>
+        <path d="M44.5 240H75.5" stroke="#9c6618" stroke-width="1"/>
+      </g>
+    </svg>
+    <!-- wave arches (decorative): top edge flipped, bottom edge as-is -->
+    <svg class="about-arches top" viewBox="0 0 1440 130" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+      <defs><g id="waveArches"><path d="M2 118A46 46 0 0 1 94 118Z" fill="#c8102e" stroke="#e9a93a" stroke-width="3"/><path d="M12 118A36 36 0 0 1 84 118M22 118A26 26 0 0 1 74 118M32 118A16 16 0 0 1 64 118" fill="none" stroke="#e9a93a" stroke-width="3.5"/><path d="M244 118A66 66 0 0 1 376 118Z" fill="#c8102e" stroke="#e9a93a" stroke-width="3"/><path d="M254 118A56 56 0 0 1 366 118M264 118A46 46 0 0 1 356 118M274 118A36 36 0 0 1 346 118M284 118A26 26 0 0 1 336 118" fill="none" stroke="#e9a93a" stroke-width="3.5"/><path d="M510 118A70 70 0 0 1 650 118Z" fill="#c8102e" stroke="#e9a93a" stroke-width="3"/><path d="M520 118A60 60 0 0 1 640 118M530 118A50 50 0 0 1 630 118M540 118A40 40 0 0 1 620 118M550 118A30 30 0 0 1 610 118" fill="none" stroke="#e9a93a" stroke-width="3.5"/><path d="M790 118A70 70 0 0 1 930 118Z" fill="#c8102e" stroke="#e9a93a" stroke-width="3"/><path d="M800 118A60 60 0 0 1 920 118M810 118A50 50 0 0 1 910 118M820 118A40 40 0 0 1 900 118M830 118A30 30 0 0 1 890 118" fill="none" stroke="#e9a93a" stroke-width="3.5"/><path d="M1064 118A66 66 0 0 1 1196 118Z" fill="#c8102e" stroke="#e9a93a" stroke-width="3"/><path d="M1074 118A56 56 0 0 1 1186 118M1084 118A46 46 0 0 1 1176 118M1094 118A36 36 0 0 1 1166 118M1104 118A26 26 0 0 1 1156 118" fill="none" stroke="#e9a93a" stroke-width="3.5"/><path d="M1346 118A46 46 0 0 1 1438 118Z" fill="#c8102e" stroke="#e9a93a" stroke-width="3"/><path d="M1356 118A36 36 0 0 1 1428 118M1366 118A26 26 0 0 1 1418 118M1376 118A16 16 0 0 1 1408 118" fill="none" stroke="#e9a93a" stroke-width="3.5"/><path d="M88 118A92 92 0 0 1 272 118Z" fill="#c8102e" stroke="#e9a93a" stroke-width="3"/><path d="M98 118A82 82 0 0 1 262 118M108 118A72 72 0 0 1 252 118M118 118A62 62 0 0 1 242 118M128 118A52 52 0 0 1 232 118M138 118A42 42 0 0 1 222 118M148 118A32 32 0 0 1 212 118" fill="none" stroke="#e9a93a" stroke-width="3.5"/><path d="M338 118A102 102 0 0 1 542 118Z" fill="#c8102e" stroke="#e9a93a" stroke-width="3"/><path d="M348 118A92 92 0 0 1 532 118M358 118A82 82 0 0 1 522 118M368 118A72 72 0 0 1 512 118M378 118A62 62 0 0 1 502 118M388 118A52 52 0 0 1 492 118M398 118A42 42 0 0 1 482 118M408 118A32 32 0 0 1 472 118" fill="none" stroke="#e9a93a" stroke-width="3.5"/><path d="M624 118A96 96 0 0 1 816 118Z" fill="#c8102e" stroke="#e9a93a" stroke-width="3"/><path d="M634 118A86 86 0 0 1 806 118M644 118A76 76 0 0 1 796 118M654 118A66 66 0 0 1 786 118M664 118A56 56 0 0 1 776 118M674 118A46 46 0 0 1 766 118M684 118A36 36 0 0 1 756 118" fill="none" stroke="#e9a93a" stroke-width="3.5"/><path d="M898 118A102 102 0 0 1 1102 118Z" fill="#c8102e" stroke="#e9a93a" stroke-width="3"/><path d="M908 118A92 92 0 0 1 1092 118M918 118A82 82 0 0 1 1082 118M928 118A72 72 0 0 1 1072 118M938 118A62 62 0 0 1 1062 118M948 118A52 52 0 0 1 1052 118M958 118A42 42 0 0 1 1042 118M968 118A32 32 0 0 1 1032 118" fill="none" stroke="#e9a93a" stroke-width="3.5"/><path d="M1170 118A92 92 0 0 1 1354 118Z" fill="#c8102e" stroke="#e9a93a" stroke-width="3"/><path d="M1180 118A82 82 0 0 1 1344 118M1190 118A72 72 0 0 1 1334 118M1200 118A62 62 0 0 1 1324 118M1210 118A52 52 0 0 1 1314 118M1220 118A42 42 0 0 1 1304 118M1230 118A32 32 0 0 1 1294 118" fill="none" stroke="#e9a93a" stroke-width="3.5"/><rect x="6" y="104" width="1428" height="20" rx="10" fill="#c8102e" stroke="#e9a93a" stroke-width="3"/></g></defs>
+      <use href="#waveArches" transform="translate(0 125) scale(1 -1)"/>
+    </svg>
+    <svg class="about-arches bottom" viewBox="0 0 1440 130" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <use href="#waveArches" transform="translate(0 5)"/>
+    </svg>
+    <div class="wrap about-grid">
+      <div>
+        <p class="eyebrow reveal">Về Trần Duy Media</p>
+        <h2 class="h-section reveal" style="--d:80ms">Đồng&nbsp;hành trên hành&nbsp;trình phát&nbsp;triển cùng&nbsp;doanh&nbsp;nghiệp.</h2>
+        <p class="about-lead reveal" style="--d:160ms">Đơn vị chuyên gia công nội dung truyền thông, thương mại quảng cáo toàn diện.</p>
+        <div class="about-cta reveal" style="--d:240ms">
+          <a class="btn btn-navy btn-arrow" href="https://tranduymedia.com/gioi-thieu">Câu chuyện của chúng tôi
+            <span class="dot"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+          </a>
+          <a class="btn btn-line" href="#dich-vu">Xem dịch vụ</a>
+        </div>
+        <dl class="stats">
+          <div class="reveal"><dd>10+</dd><dt>Năm kinh nghiệm<br>thực chiến</dt></div>
+          <div class="reveal" style="--d:90ms"><dd>5</dd><dt>Mảng dịch vụ<br>trọn gói</dt></div>
+          <div class="reveal" style="--d:180ms"><dd>2</dd><dt>Studio 24m²<br>&amp; 150m²</dt></div>
+          <div class="reveal" style="--d:270ms"><dd>A–Z</dd><dt>Một đầu mối<br>chịu trách nhiệm</dt></div>
+        </dl>
+      </div>
+
+      <div class="about-media">
+        <span class="num" aria-hidden="true">10+</span>
+        <div class="big reveal" style="--d:100ms"><img src="images/bts/bts-05.webp" alt="Studio Trần Duy Media với hệ thống đèn chuyên nghiệp" loading="lazy"></div>
+        <div class="small reveal" style="--d:200ms"><img src="images/about-hd/studio-interview.webp" alt="Setup quay phỏng vấn tại studio Trần Duy Media" loading="lazy" style="object-position:center 55%"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section services" id="dich-vu" data-theme="dark">
+    <img class="svc-fans" src="images/paper-fans.png" alt="" aria-hidden="true" loading="lazy">
+    <div class="wrap">
+      <p class="eyebrow reveal">Tran Duy Media</p>
+      <div class="services-head">
+        <h2 class="h-section reveal" style="--d:80ms">Hệ sinh thái<br>dịch&nbsp;vụ <span class="accent nowrap">trọng tâm.</span></h2>
+        <div class="services-tag reveal" style="--d:160ms">
+          <p>All in for production</p>
+          <button class="btn" type="button" data-play-reel>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg>Showreel
+          </button>
+        </div>
+      </div>
+
+      <div class="sheet">
+        <div class="sheet-meta">
+          <span>Project: <b>Trần Duy Media</b></span>
+          <span>Services: 06</span>
+          <span>Sheet <em>01</em> / 01</span>
+        </div>
+
+        <ol class="cards">
+          <li class="card reveal">
+            <a href="https://tranduymedia.com/dich-vu/san-xuat-itvc-viral">
+              <div class="card-img"><img src="images/services/itvc-elip-1.webp" alt="TVC / iTVC" loading="lazy" style="object-position:center 40%"></div>
+              <h3>TVC / iTVC</h3>
+              <p>Quảng cáo 15–60s cho TV và các nền tảng online.</p>
+            </a>
+            <div class="card-foot">
+              <a class="btn btn-orange" href="#lien-he"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:12px;height:12px"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Liên hệ tư vấn</a>
+              <a class="card-more" href="https://tranduymedia.com/dich-vu/san-xuat-itvc-viral">Xem thêm <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+            </div>
+          </li>
+          <li class="card reveal" style="--d:90ms">
+            <a href="https://tranduymedia.com/dich-vu/san-xuat-video-short">
+              <div class="card-img"><img src="images/about/reel-short.webp" alt="Short video commercial" loading="lazy"></div>
+              <h3>Short video commercial</h3>
+              <p>TikTok, Reels, Shorts — nhịp nhanh, bám xu hướng.</p>
+            </a>
+            <div class="card-foot">
+              <a class="btn btn-orange" href="#lien-he"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:12px;height:12px"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Liên hệ tư vấn</a>
+              <a class="card-more" href="https://tranduymedia.com/dich-vu/san-xuat-video-short">Xem thêm <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+            </div>
+          </li>
+          <li class="card reveal" style="--d:180ms">
+            <a href="https://tranduymedia.com/dich-vu/phim-doanh-nghiep-su-kien">
+              <div class="card-img"><img src="images/clips/itvc-2.webp" alt="Documentary, talkshow &amp; testimonial" loading="lazy" style="object-position:center 40%"></div>
+              <h3>Documentary, talkshow &amp; testimonial</h3>
+              <p>Câu chuyện thương hiệu, phỏng vấn, chân dung nhà sáng lập.</p>
+            </a>
+            <div class="card-foot">
+              <a class="btn btn-orange" href="#lien-he"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:12px;height:12px"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Liên hệ tư vấn</a>
+              <a class="card-more" href="https://tranduymedia.com/dich-vu/phim-doanh-nghiep-su-kien">Xem thêm <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+            </div>
+          </li>
+          <li class="card reveal">
+            <a href="https://tranduymedia.com/dich-vu/phim-doanh-nghiep-su-kien">
+              <div class="card-img"><img src="images/about/reel-warehouse.webp" alt="Phim doanh nghiệp" loading="lazy" style="object-position:center 60%"></div>
+              <h3>Phim doanh nghiệp</h3>
+              <p>Profile, năng lực, nhà xưởng — phục vụ đấu thầu.</p>
+            </a>
+            <div class="card-foot">
+              <a class="btn btn-orange" href="#lien-he"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:12px;height:12px"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Liên hệ tư vấn</a>
+              <a class="card-more" href="https://tranduymedia.com/dich-vu/phim-doanh-nghiep-su-kien">Xem thêm <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+            </div>
+          </li>
+          <li class="card reveal" style="--d:90ms">
+            <a href="https://tranduymedia.com/dich-vu/phim-doanh-nghiep-su-kien">
+              <div class="card-img"><img src="images/about-hd/event-ballroom.webp" alt="Video sự kiện" loading="lazy" style="object-position:center 45%"></div>
+              <h3>Video sự kiện</h3>
+              <p>Hội nghị, tất niên, ra mắt — highlight bàn giao trong ngày.</p>
+            </a>
+            <div class="card-foot">
+              <a class="btn btn-orange" href="#lien-he"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:12px;height:12px"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Liên hệ tư vấn</a>
+              <a class="card-more" href="https://tranduymedia.com/dich-vu/phim-doanh-nghiep-su-kien">Xem thêm <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+            </div>
+          </li>
+          <li class="card reveal" style="--d:180ms">
+            <a href="https://tranduymedia.com/dich-vu/cho-thue-studio">
+              <div class="card-img"><img src="images/about-hd/studio-hall.webp" alt="Cho thuê studio" loading="lazy"></div>
+              <h3>Cho thuê studio</h3>
+              <p>Room 24m² &amp; 150m² — sẵn đèn, phông nền, thuê theo giờ.</p>
+            </a>
+            <div class="card-foot">
+              <a class="btn btn-orange" href="#lien-he"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:12px;height:12px"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Liên hệ tư vấn</a>
+              <a class="card-more" href="https://tranduymedia.com/dich-vu/cho-thue-studio">Xem thêm <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESS ============ -->
+  <section class="section process" data-theme="light">
+    <!-- red/gold arch band (decorative): top edge flipped, bottom edge as-is -->
+    <svg class="proc-wave top" viewBox="0 0 1440 130" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><defs><g id="pSpark" fill="#c8102e" stroke="#e9a93a" stroke-width="2"><circle cy="-8" r="6"/><circle cy="8" r="6"/><circle cx="-8" r="6"/><circle cx="8" r="6"/><circle r="4" fill="#e9a93a" stroke="none"/></g><g id="procWave"><circle cx="490" cy="98" r="70" fill="#c8102e" stroke="#e9a93a" stroke-width="4"/><g fill="none" stroke="#e9a93a" stroke-width="3.5"><circle cx="490" cy="98" r="58"/><circle cx="490" cy="98" r="46"/><circle cx="490" cy="98" r="34"/><circle cx="490" cy="98" r="22"/><circle cx="490" cy="98" r="10"/></g><circle cx="735" cy="98" r="66" fill="#c8102e" stroke="#e9a93a" stroke-width="4"/><g fill="none" stroke="#e9a93a" stroke-width="3.5"><circle cx="735" cy="98" r="54"/><circle cx="735" cy="98" r="42"/><circle cx="735" cy="98" r="30"/><circle cx="735" cy="98" r="18"/></g><circle cx="980" cy="98" r="72" fill="#c8102e" stroke="#e9a93a" stroke-width="4"/><g fill="none" stroke="#e9a93a" stroke-width="3.5"><circle cx="980" cy="98" r="60"/><circle cx="980" cy="98" r="48"/><circle cx="980" cy="98" r="36"/><circle cx="980" cy="98" r="24"/><circle cx="980" cy="98" r="12"/></g><circle cx="360" cy="98" r="70" fill="#c8102e" stroke="#e9a93a" stroke-width="4"/><g fill="none" stroke="#e9a93a" stroke-width="3.5"><circle cx="360" cy="98" r="58"/><circle cx="360" cy="98" r="46"/><circle cx="360" cy="98" r="34"/><circle cx="360" cy="98" r="22"/><circle cx="360" cy="98" r="10"/></g><circle cx="610" cy="98" r="84" fill="#c8102e" stroke="#e9a93a" stroke-width="4"/><g fill="none" stroke="#e9a93a" stroke-width="3.5"><circle cx="610" cy="98" r="72"/><circle cx="610" cy="98" r="60"/><circle cx="610" cy="98" r="48"/><circle cx="610" cy="98" r="36"/><circle cx="610" cy="98" r="24"/><circle cx="610" cy="98" r="12"/></g><circle cx="860" cy="98" r="84" fill="#c8102e" stroke="#e9a93a" stroke-width="4"/><g fill="none" stroke="#e9a93a" stroke-width="3.5"><circle cx="860" cy="98" r="72"/><circle cx="860" cy="98" r="60"/><circle cx="860" cy="98" r="48"/><circle cx="860" cy="98" r="36"/><circle cx="860" cy="98" r="24"/><circle cx="860" cy="98" r="12"/></g><circle cx="1105" cy="98" r="68" fill="#c8102e" stroke="#e9a93a" stroke-width="4"/><g fill="none" stroke="#e9a93a" stroke-width="3.5"><circle cx="1105" cy="98" r="56"/><circle cx="1105" cy="98" r="44"/><circle cx="1105" cy="98" r="32"/><circle cx="1105" cy="98" r="20"/></g><path d="M0 104H44V96Q44 92 48 92H66V86Q66 82 70 82H1370Q1374 82 1374 86V92H1392Q1396 92 1396 96V104H1440V134H0Z" fill="#c8102e" stroke="#e9a93a" stroke-width="4" stroke-linejoin="round"/><path d="M0 112H1440" stroke="#e9a93a" stroke-width="2" opacity=".55"/><use href="#pSpark" transform="translate(245 62) scale(1)"/><use href="#pSpark" transform="translate(545 20) scale(0.8)"/><use href="#pSpark" transform="translate(735 13) scale(1)"/><use href="#pSpark" transform="translate(925 20) scale(0.8)"/><use href="#pSpark" transform="translate(1225 60) scale(1)"/></g></defs><use href="#procWave" transform="translate(0 130) scale(1 -1)"/></svg>
+    <svg class="proc-wave bottom" viewBox="0 0 1440 130" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><use href="#procWave"/></svg>
+    <img class="proc-deco right" src="images/process-lantern-right.png" alt="" aria-hidden="true" loading="lazy">
+    <img class="proc-deco left" src="images/process-lantern-left.png" alt="" aria-hidden="true" loading="lazy">
+    <div class="wrap process-grid">
+      <div class="process-intro">
+        <p class="eyebrow reveal">Quy trình làm việc</p>
+        <h2 class="h-section reveal" style="--d:80ms">Quy trình sản xuất.</h2>
+        <p class="reveal" style="--d:160ms">Quy trình chặt chẽ và khắt khe đảm bảo chất lượng thành phẩm, giúp bạn an tâm đồng hành cùng chúng tôi.</p>
+        <a class="btn btn-navy btn-arrow reveal" style="--d:240ms" href="#lien-he">Bắt đầu dự án mới cùng chúng tôi
+          <span class="dot"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+        </a>
+      </div>
+
+      <ol class="steps">
+        <li class="step reveal">
+          <span class="step-num">01</span>
+          <div><h3>Tiếp nhận</h3><p>Tiếp nhận nhu cầu khách hàng, mục tiêu dự án, format video, ngân sách và thời gian.</p></div>
+        </li>
+        <li class="step reveal">
+          <span class="step-num">02</span>
+          <div><h3>Đề xuất định hướng</h3><p>Đề xuất ý tưởng, bảng giá và timeline thực hiện.</p></div>
+        </li>
+        <li class="step reveal">
+          <span class="step-num">03</span>
+          <div><h3>Hợp đồng</h3><p>Ký hợp đồng và đặt cọc.</p></div>
+        </li>
+        <li class="step reveal">
+          <span class="step-num">04</span>
+          <div><h3>Sản xuất</h3><p>- Tiền kỳ: kịch bản chi tiết, treatment, site-check, diễn viên, bối cảnh, call sheet, PPM.<br>- Onset: sản xuất theo đúng timeline đã thống nhất.<br>- Hậu kỳ: hậu kỳ, feedback và chỉnh sửa hoàn chỉnh.</p></div>
+        </li>
+        <li class="step reveal">
+          <span class="step-num">05</span>
+          <div><h3>Nghiệm thu &amp; bàn giao</h3><p>Bàn giao bản final, toàn bộ source qua ổ cứng, nghiệm thu, thanh lý hợp đồng và xuất hoá đơn.</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ PARTNERS ============ -->
+  <section class="partners" data-theme="dark">
+    <div class="wrap"><h2 class="reveal">Đối tác tiêu biểu đồng hành</h2></div>
+    <div class="marquee">
+      <ul class="marquee-track">
+        <li><img src="images/partners/ddg.webp" alt="Dong Duong Group" loading="lazy"></li>
+        <li><img src="images/partners/move-red.webp" alt="Move" loading="lazy"></li>
+        <li><img src="images/partners/zema.webp" alt="Zema" loading="lazy"></li>
+        <li><img src="images/partners/vtc-academy.webp" alt="VTC Academy" loading="lazy"></li>
+        <li><img src="images/partners/yonny.webp" alt="Yonny" loading="lazy"></li>
+        <li><img src="images/partners/vgems.webp" alt="VGEMS" loading="lazy"></li>
+        <li><img src="images/partners/elipsport-red.webp" alt="Elipsport" loading="lazy"></li>
+        <li><img src="images/partners/namsan.webp" alt="Nam San Restaurant" loading="lazy"></li>
+        <!-- duplicated set for a seamless loop -->
+        <li aria-hidden="true"><img src="images/partners/ddg.webp" alt="" loading="lazy"></li>
+        <li aria-hidden="true"><img src="images/partners/move-red.webp" alt="" loading="lazy"></li>
+        <li aria-hidden="true"><img src="images/partners/zema.webp" alt="" loading="lazy"></li>
+        <li aria-hidden="true"><img src="images/partners/vtc-academy.webp" alt="" loading="lazy"></li>
+        <li aria-hidden="true"><img src="images/partners/yonny.webp" alt="" loading="lazy"></li>
+        <li aria-hidden="true"><img src="images/partners/vgems.webp" alt="" loading="lazy"></li>
+        <li aria-hidden="true"><img src="images/partners/elipsport-red.webp" alt="" loading="lazy"></li>
+        <li aria-hidden="true"><img src="images/partners/namsan.webp" alt="" loading="lazy"></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ CTA + FOOTER ============ -->
+<footer class="footer" data-theme="dark">
+  <img class="footer-plum" src="images/footer-plum.png" alt="" aria-hidden="true" loading="lazy">
+  <div class="cta" id="lien-he">
+    <div class="wrap cta-inner">
+      <h2 class="reveal">Bắt đầu dự án <span class="accent">tiếp theo</span><br>cùng chúng tôi.</h2>
+      <div class="cta-btns reveal" style="--d:100ms">
+        <a class="btn btn-orange btn-arrow" href="tel:+84971542026">Đặt lịch tư vấn
+          <span class="dot"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+        </a>
+        <a class="btn btn-ghost" href="tel:+84971542026">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          097 154 2026
+        </a>
+      </div>
+      <p class="cta-mail reveal" style="--d:200ms">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        Hoặc gửi email: <a href="mailto:tranduymediagroup@gmail.com">tranduymediagroup@gmail.com</a>
+      </p>
+    </div>
+  </div>
+
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a href="#top" aria-label="Trần Duy Media – Trang chủ"><img class="logo-f" src="images/brand/logo-light.webp" alt="Trần Duy Media" width="989" height="768" loading="lazy"></a>
+      <p>Trần Duy Media đối tác gia&nbsp;công video, hình&nbsp;ảnh thương&nbsp;mại quảng&nbsp;cáo và cho thuê studio uy tín cho doanh nghiệp.</p>
+      <p class="mst">MST: <b>0317855967</b></p>
+      <div class="socials">
+        <a href="https://www.facebook.com/TranDuyMedia" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8.5a.5.5 0 0 1 .5-.5z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div>
+      <h3>Dịch vụ</h3>
+      <ul class="footer-links">
+        <li><a href="https://tranduymedia.com/dich-vu/san-xuat-video-short">Sản xuất video short marketing</a></li>
+        <li><a href="https://tranduymedia.com/dich-vu/san-xuat-itvc-viral">Sản xuất iTVC, Viral</a></li>
+        <li><a href="https://tranduymedia.com/dich-vu/phim-doanh-nghiep-su-kien">Sản xuất phim doanh nghiệp, sự kiện</a></li>
+        <li><a href="https://tranduymedia.com/dich-vu/chup-anh-quang-cao">Chụp ảnh quảng cáo</a></li>
+        <li><a href="https://tranduymedia.com/dich-vu/cho-thue-studio">Cho thuê studio, bối cảnh</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-map-col">
+      <h3>Bản đồ</h3>
+      <div class="footer-map map">
+        <a class="map-open" href="https://www.google.com/maps/search/?api=1&amp;query=456%2F26+Hu%E1%BB%B3nh+T%E1%BA%A5n+Ph%C3%A1t%2C+Nh%C3%A0+B%C3%A8" target="_blank" rel="noopener noreferrer">Mở trong Maps
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M21 3l-9 9M19 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5"/></svg>
+        </a>
+        <iframe title="Bản đồ Trần Duy Media" src="https://maps.google.com/maps?q=456%2F26%20Hu%E1%BB%B3nh%20T%E1%BA%A5n%20Ph%C3%A1t%2C%20Nh%C3%A0%20B%C3%A8%2C%20TP.%20H%E1%BB%93%20Ch%C3%AD%20Minh&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Liên hệ</h3>
+      <ul class="contact-list">
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=456%2F26+Hu%E1%BB%B3nh+T%E1%BA%A5n+Ph%C3%A1t%2C+Nh%C3%A0+B%C3%A8" target="_blank" rel="noopener noreferrer">456/26 Huỳnh Tấn Phát, KP7, Nhà Bè, TP. Hồ Chí Minh</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          <a href="tel:+84971542026">097 154 2026</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          <a href="mailto:tranduymediagroup@gmail.com">tranduymediagroup@gmail.com</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          Thứ 2 – Chủ nhật, 8:00 – 21:00
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="wrap">
+      <p>© 2026 Trần Duy Media. All rights reserved. · <a href="https://tranduymedia.com/chinh-sach-bao-mat">Chính sách bảo mật</a></p>
+      <nav aria-label="Liên kết chân trang">
+        <a href="https://tranduymedia.com/gioi-thieu">Về chúng tôi</a>
+        <a href="#dich-vu">Video &amp; Hình ảnh</a>
+        <a href="https://tranduymedia.com/dich-vu/cho-thue-studio">Cho thuê studio</a>
+        <a href="#lien-he">Liên hệ</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ FLOATING CONTACT ============ -->
+<div class="float" id="float">
+  <a href="https://m.me/TranDuyMedia" target="_blank" rel="noopener noreferrer" aria-label="Chat Messenger">
+    <span class="tip">Chat Messenger</span>
+    <span class="fab fab-messenger"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.24 0 0 4.952 0 11.64c0 3.499 1.434 6.521 3.769 8.61a.96.96 0 0 1 .323.683l.065 2.135a.96.96 0 0 0 1.347.85l2.381-1.053a.96.96 0 0 1 .641-.046A13 13 0 0 0 12 23.28c6.76 0 12-4.952 12-11.64S18.76 0 12 0m6.806 7.44c.522-.03.971.567.63 1.094l-4.178 6.457a.707.707 0 0 1-.977.208l-3.87-2.504a.44.44 0 0 0-.49.007l-4.363 3.01c-.637.438-1.415-.317-.995-.966l4.179-6.457a.706.706 0 0 1 .977-.21l3.87 2.505c.15.097.344.094.491-.007l4.362-3.008a.7.7 0 0 1 .364-.13"/></svg></span>
+  </a>
+  <a href="https://zalo.me/0971542026" target="_blank" rel="noopener noreferrer" aria-label="Chat Zalo">
+    <span class="tip">Chat Zalo</span>
+    <span class="fab fab-zalo"><svg width="30" height="11" viewBox="0 7.6 24 8.8" fill="currentColor"><path d="M12.49 10.2722v-.4496h1.3467v6.3218h-.7704a.576.576 0 01-.5763-.5729l-.0006.0005a3.273 3.273 0 01-1.9372.6321c-1.8138 0-3.2844-1.4697-3.2844-3.2823 0-1.8125 1.4706-3.2822 3.2844-3.2822a3.273 3.273 0 011.9372.6321l.0006.0005zM6.9188 7.7896v.205c0 .3823-.051.6944-.2995 1.0605l-.03.0343c-.0542.0615-.1815.206-.2421.2843L2.024 14.8h4.8948v.7682a.5764.5764 0 01-.5767.5761H0v-.3622c0-.4436.1102-.6414.2495-.8476L4.8582 9.23H.1922V7.7896h6.7266zm8.5513 8.3548a.4805.4805 0 01-.4803-.4798v-7.875h1.4416v8.3548H15.47zM20.6934 9.6C22.52 9.6 24 11.0807 24 12.9044c0 1.8252-1.4801 3.306-3.3066 3.306-1.8264 0-3.3066-1.4808-3.3066-3.306 0-1.8237 1.4802-3.3044 3.3066-3.3044zm-10.1412 5.253c1.0675 0 1.9324-.8645 1.9324-1.9312 0-1.065-.865-1.9295-1.9324-1.9295s-1.9324.8644-1.9324 1.9295c0 1.0667.865 1.9312 1.9324 1.9312zm10.1412-.0033c1.0737 0 1.945-.8707 1.945-1.9453 0-1.073-.8713-1.9436-1.945-1.9436-1.0753 0-1.945.8706-1.945 1.9436 0 1.0746.8697 1.9453 1.945 1.9453z"/></svg></span>
+  </a>
+  <a href="tel:+84971542026" aria-label="Gọi 097 154 2026">
+    <span class="tip">Gọi 097 154 2026</span>
+    <span class="fab fab-call"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+  </a>
+</div>
+<button class="to-top" id="toTop" type="button" aria-label="Lên đầu trang">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script>
+(function () {
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+
+  /* reveal on scroll */
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+    });
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+  $$('.reveal').forEach(function (el) { io.observe(el); });
+
+  /* hero slideshow */
+  var slides = $$('.hero-slide'), dots = $$('.hero-dot'), cur = $('#heroCur'), idx = 0, timer;
+  function show(n) {
+    idx = (n + slides.length) % slides.length;
+    slides.forEach(function (s, i) { s.classList.toggle('is-active', i === idx); });
+    dots.forEach(function (d, i) {
+      d.classList.remove('is-active');
+      d.classList.toggle('is-done', i < idx);
+      if (i === idx) { void d.offsetWidth; d.classList.add('is-active'); }
+    });
+    if (cur) cur.textContent = ('0' + (idx + 1)).slice(-2);
+    clearTimeout(timer);
+    timer = setTimeout(function () { show(idx + 1); }, 6000);
+  }
+  dots.forEach(function (d, i) { d.addEventListener('click', function () { show(i); }); });
+  show(0);
+
+  /* header theme + floating buttons */
+  var header = $('#header'), themed = $$('[data-theme]'), float = $('#float'), toTop = $('#toTop');
+  function onScroll() {
+    var probe = header.getBoundingClientRect().bottom - 10, theme = 'dark';
+    themed.forEach(function (s) {
+      var r = s.getBoundingClientRect();
+      if (r.top <= probe && r.bottom > probe) theme = s.getAttribute('data-theme');
+    });
+    header.classList.toggle('is-light', theme === 'light' || document.body.classList.contains('menu-open'));
+    var past = window.scrollY > window.innerHeight * 0.5;
+    float.classList.toggle('is-on', past);
+    toTop.classList.toggle('is-on', past);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  onScroll();
+  toTop.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+  /* mobile menu */
+  var burger = $('.burger'), menu = $('#mobile-menu');
+  function setMenu(open) {
+    document.body.classList.toggle('menu-open', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+    burger.setAttribute('aria-expanded', String(open));
+    burger.setAttribute('aria-label', open ? 'Đóng menu' : 'Mở menu');
+    menu.setAttribute('aria-hidden', String(!open));
+    onScroll();
+  }
+  burger.addEventListener('click', function () { setMenu(!document.body.classList.contains('menu-open')); });
+  $$('a', menu).forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+
+  /* showreel */
+  var reel = $('#reel'), video = $('video', reel);
+  var playBtn = $('[data-reel="play"]', reel), muteBtn = $('[data-reel="mute"]', reel);
+  var ICON_PLAY = playBtn.innerHTML;
+  var ICON_PAUSE = '<svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M7 5h3v14H7zM14 5h3v14h-3z"/></svg>';
+  function sync() {
+    var playing = !video.paused;
+    reel.classList.toggle('is-playing', playing);
+    playBtn.innerHTML = playing ? ICON_PAUSE : ICON_PLAY;
+    playBtn.setAttribute('aria-label', playing ? 'Tạm dừng' : 'Phát');
+    $('.lbl', muteBtn).textContent = video.muted ? 'Bật tiếng' : 'Tắt tiếng';
+    muteBtn.setAttribute('aria-pressed', String(!video.muted));
+  }
+  function toggle() { if (video.paused) video.play(); else video.pause(); }
+  ['play', 'pause', 'volumechange'].forEach(function (ev) { video.addEventListener(ev, sync); });
+  $('.reel-cover', reel).addEventListener('click', toggle);
+  playBtn.addEventListener('click', toggle);
+  muteBtn.addEventListener('click', function () { video.muted = !video.muted; if (video.paused) video.play(); });
+  $('[data-reel="full"]', reel).addEventListener('click', function () {
+    var fs = video.requestFullscreen || video.webkitRequestFullscreen || video.webkitEnterFullscreen;
+    video.muted = false; video.play();
+    if (fs) fs.call(video);
+  });
+  /* autoplay muted while visible */
+  new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (e.isIntersecting) video.play().catch(function () {});
+      else if (!video.paused) video.pause();
+    });
+  }, { threshold: 0.35 }).observe(reel);
+  /* "Xem showreel" buttons */
+  $$('[data-play-reel]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      $('#showreel').scrollIntoView({ behavior: 'smooth' });
+      setTimeout(function () { video.muted = false; video.play(); }, 700);
+    });
+  });
+})();
+</script>
+</body>
+</html>
